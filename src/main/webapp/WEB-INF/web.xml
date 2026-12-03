@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+ 
+ 
+ <!-- Application Name -->
+  <display-name>ServletContextConfigApp</display-name>
+  
+  	<!-- Common parameter accessible by all servlet -->
+  	<context-param>
+  		<param-name>websiteName</param-name>
+  		<param-value>Luminar Technolab</param-value>
+  	</context-param>
+  	
+  	<!-- ==========Calicut servlet===================== -->
+  	<!-- Servlet Definition -->
+  	<servlet>
+  		<!-- Logical Name of servlet -->
+  		<servlet-name>calicut</servlet-name>
+  		<!-- fully qualified class name -->
+  		<servlet-class>com.LuminarCalicut</servlet-class>
+  		
+  		<!-- servlet-specific initialization parameter -->
+  		<init-param>
+  			<!-- Parameter Name -->
+  			<param-name>Address</param-name>
+  			<!-- parameter VAlue -->
+  			<param-value>
+  				2nd Floor,61/10222,
+  				Mullath Building,
+  				opp.KSRTC Bus Stand,
+  				MAvoor Road,
+  				Calicut,Kerala-673001
+  			</param-value>
+  		</init-param>
+  		
+  	</servlet>
+  	
+  	<!-- URL mapping -->
+  	<servlet-mapping>
+  		<!-- Must match servlet-name above -->
+  		<servlet-name>calicut</servlet-name>
+  		<!-- URL pattern -->
+  		<url-pattern>/calicut</url-pattern>
+  	</servlet-mapping>
+  	
+  	
+  	
+  	<!-- ==========Kochi servlet===================== -->
+  	<!-- Servlet Definition -->
+  	<servlet>
+  		<!-- Logical Name of servlet -->
+  		<servlet-name>kochi</servlet-name>
+  		<!-- fully qualified class name -->
+  		<servlet-class>com.LuminarKochi</servlet-class>
+  		
+  		<!-- servlet-specific initialization parameter -->
+  		<init-param>
+  			<!-- Parameter Name -->
+  			<param-name>Address</param-name>
+  			<!-- parameter VAlue -->
+  			<param-value>
+  				Ground Floor,KL Realty,
+  				Juma Masjid Road,
+  				Seaaport-Airport Road,
+  				Near District Panchayt,
+  				Kakkanad,
+  				kochi,Kerala-682030
+  			</param-value>
+  		</init-param>
+  		
+  	</servlet>
+  	
+  	<!-- URL mapping -->
+  	<servlet-mapping>
+  		<!-- Must match servlet-name above -->
+  		<servlet-name>kochi</servlet-name>
+  		<!-- URL pattern -->
+  		<url-pattern>/kochi</url-pattern>
+  	</servlet-mapping>
+  
+</web-app>
